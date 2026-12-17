@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002010-C4E5-QuarterEdgeCoefficientForSixChromaticCriticalGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "43aeca9826a5e9f52a07be81484874fda3a809f641ad64f2961edee44aefacb6",
+      "source": {
+        "revision": "35bc3f3996c06b11b291acb5ba7635313946c173",
+        "path": "README.md",
+        "sha256": "8758b273f23ba554cdff73b8c97044e1fea1bfacf195330df36ef4c7a25e18cf",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1969), §2, printed p. 28 (PDF page 2). The line immediately after the three-limit conjecture following equation (3), beginning “but could not even prove”. See also Dirac’s lower bound in equation (2). Erdős Problems 917, question 2.",
+        "prior_credit": "Paul Erdős posed the asymptotic question. Gabriel Andrew Dirac joined two odd cycles of equal length to give a lower bound with leading coefficient one quarter along an unbounded sequence of orders. See equation (2)."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\geq6$, let $f_6(n)$ be the maximum number of edges in an $n$-vertex graph with chromatic number six whose chromatic number drops when any edge is deleted. Is it true that\n$$f_6(n)\\sim\\frac{n^2}{4}\\qquad(n\\to\\infty)?$$\nEquivalently, does $f_6(n)/n^2$ converge to $1/4$?",
+          "title": "One-quarter quadratic edge coefficient for six-chromatic edge-critical graphs",
+          "value": "The target asks for the full limit at chromatic number six. The leading coefficient measures the sharp asymptotic edge count, including the upper bound."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\geq6$，记 $f_6(n)$ 为所有含 $n$ 个顶点、色数恰为六且删去任意一条边都会使色数下降的图的最大边数。是否有\n$$f_6(n)\\sim\\frac{n^2}{4}\\qquad(n\\to\\infty)?$$\n等价地，$f_6(n)/n^2$ 是否收敛到 $1/4$？",
+          "title": "六色删边临界图最大边数的四分之一渐近系数",
+          "value": "该命题固定色数为六，要求证明完整的极限。首项系数刻画最大边数的精确渐近规模，其中也包含上界。"
+        }
+      }
+    }
+  }
 }
